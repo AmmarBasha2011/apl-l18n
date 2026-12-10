@@ -3,7 +3,7 @@
  "package": "l18n",
  "version": "1.0.0",
  "title": "مكتبة l18n للغة APL",
- "description": "مكتبة l18n للغة APL. كلمات عربية للغة APL تلف حزمة l18n.",
+ "description": "ترجمة أسماء المناطق الزمنية والأقاليم بأسماء عربية: الخرائط ومجموعاتها الفرعية.",
  "entry": "l18n_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
